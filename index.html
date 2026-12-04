@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The City That Forgot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="game">
+
+    <div id="intro" class="screen">
+      <div class="eyebrow">AN INTERACTIVE MYSTERY EXPERIENCE</div>
+      <h1>THE CITY<br>THAT FORGOT</h1>
+      <p>Every night, the city forgets someone.</p>
+      <p>Tonight, it has forgotten you.</p>
+      <button id="start">ENTER THE CITY</button>
+      <div class="controls">WASD TO MOVE · MOUSE TO LOOK · E TO INVESTIGATE</div>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="top-label">2:17 AM <span>● SIGNAL LOST</span></div>
+      <div id="crosshair">+</div>
+      <div id="interaction">PRESS E TO INVESTIGATE</div>
+      <div id="objective">OBJECTIVE: FIND SOMETHING FAMILIAR</div>
+    </div>
+
+    <div id="dialogue" class="screen hidden">
+      <div class="dialogue-label">UNKNOWN SENDER</div>
+      <div id="dialogue-text"></div>
+      <button id="continue">CONTINUE</button>
+    </div>
+
+    <div id="ending" class="screen hidden">
+      <h2>THE SIGNAL HAS FOUND YOU.</h2>
+      <p>Your story has only just begun.</p>
+      <button id="restart">PLAY AGAIN</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
